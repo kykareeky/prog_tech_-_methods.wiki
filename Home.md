@@ -1,1 +1,1 @@
-.
+Welcome to the programming technologies and methods wiki
